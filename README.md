@@ -4,6 +4,56 @@ I work professionally in software, build games, audio plug-ins, and computer gra
 
 [**Play my games and try my audio tools at jrod.download ↗**](https://jrod.download/)
 
+## Three.js playgrounds
+
+When something looks off in a game, I like to pull it into a tiny scene where I can change one thing at a time. Click any image to try it.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jrodthewiz.github.io/three-loft/"><img src="https://raw.githubusercontent.com/jrodthewiz/three-loft/dda3fce55038363b19cfadca99b444ede631d9e2/preview.png" width="100%" alt="Blue and ivory vase with editable cross-sections"></a>
+      <p><strong>Loft</strong> · <a href="https://jrodthewiz.github.io/three-loft/">Try it ↗</a> · <a href="https://github.com/jrodthewiz/three-loft">Source</a><br>
+      Pull the blue handles to shape a ceramic vase, then take the cross-sections with you.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jrodthewiz.github.io/three-bounce-grid/"><img src="https://raw.githubusercontent.com/jrodthewiz/three-bounce-grid/3338207c666df1bda0846c044f2e4bb0936b2f41/preview.png" width="100%" alt="Reflected red light in a miniature room"></a>
+      <p><strong>Bounce Grid</strong> · <a href="https://jrodthewiz.github.io/three-bounce-grid/">Try it ↗</a> · <a href="https://github.com/jrodthewiz/three-bounce-grid">Source</a><br>
+      Switch a wall from red to blue and watch the light on the white ball change.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jrodthewiz.github.io/three-motion-trails/"><img src="https://raw.githubusercontent.com/jrodthewiz/three-motion-trails/0542b5c97f255ccce5b9f78511dcd05c17db561a/preview.png" width="100%" alt="Three colored trails at different update rates"></a>
+      <p><strong>Motion Trails</strong> · <a href="https://jrodthewiz.github.io/three-motion-trails/">Try it ↗</a> · <a href="https://github.com/jrodthewiz/three-motion-trails">Source</a><br>
+      Pause the same motion at 30, 60 and 120 Hz. How long is each tail?</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jrodthewiz.github.io/three-foot-shadows/"><img src="https://raw.githubusercontent.com/jrodthewiz/three-foot-shadows/122d9895715670ad0a9c285f9fcbb8b63870d489/preview.png" width="100%" alt="Two shoes and their contact shadows"></a>
+      <p><strong>Foot Shadows</strong> · <a href="https://jrodthewiz.github.io/three-foot-shadows/">Try it ↗</a> · <a href="https://github.com/jrodthewiz/three-foot-shadows">Source</a><br>
+      Scrub through a step. The heel lifts while the toe still touches the floor.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jrodthewiz.github.io/three-instance-meter/"><img src="https://raw.githubusercontent.com/jrodthewiz/three-instance-meter/b475ad056427c0920cc87015c9b62df82c9a98bf/preview.png" width="100%" alt="Tile field with measured WebGL uploads"></a>
+      <p><strong>Instance Meter</strong> · <a href="https://jrodthewiz.github.io/three-instance-meter/">Try it ↗</a> · <a href="https://github.com/jrodthewiz/three-instance-meter">Source</a><br>
+      I wanted to see how many bytes it takes to move just 100 tiles out of 10,000.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jrodthewiz.github.io/three-shader-audit/"><img src="https://raw.githubusercontent.com/jrodthewiz/three-shader-audit/7be9df9b759f8e51566d62ba14b23fb27987f174/preview.png" width="100%" alt="Six material swatches and the linked shader count"></a>
+      <p><strong>Shader Audit</strong> · <a href="https://jrodthewiz.github.io/three-shader-audit/">Try it ↗</a> · <a href="https://github.com/jrodthewiz/three-shader-audit">Source</a><br>
+      Six paint colors can share one shader. Flip a switch to see what breaks that up.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://jrodthewiz.github.io/three-overlap/"><img src="https://raw.githubusercontent.com/jrodthewiz/three-overlap/fd31618b14fd7b67cb151755656ef2c7d66601c8/preview.png" width="62%" alt="Two overlapping planes with the shared region highlighted"></a>
+      <p><strong>Overlap</strong> · <a href="https://jrodthewiz.github.io/three-overlap/">Try it ↗</a> · <a href="https://github.com/jrodthewiz/three-overlap">Source</a><br>
+      Two panels can fight over a sliver of the same surface. Slide one across the other to find it.</p>
+    </td>
+  </tr>
+</table>
+
 ## Tools I keep coming back to
 
 <table>
