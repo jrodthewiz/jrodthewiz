@@ -1,6 +1,6 @@
 # Hey, I’m Juan (JRod)
 
-I make beats, build audio plug-ins, and write browser games. Sometimes I open FL Studio to work on a beat and end up in C++ building the effect I wanted to hear.
+I work professionally in software, build games, audio plug-ins, and computer graphics. Sometimes I open FL Studio to work on a beat and end up in C++ building the effect I wanted to hear.
 
 [**Play my games and try my audio tools at jrod.download ↗**](https://jrod.download/)
 
